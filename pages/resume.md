@@ -11,17 +11,18 @@ title: Résumé
 ---
 
 ## Summary
-Mathematician at the University of Cambridge with strong interests in applied mathematics and theoretical physics, particularly quantum mechanics, general relativity, and fluid dynamics. Actively engaged in mathematics outreach and education, with experience mentoring university applicants and communicating complex concepts to diverse audiences (ages 8–adult). Accomplished musician with teaching and performance experience. Seeking PhD opportunities or careers integrating mathematical problem-solving with research or education.
+Mathematician at the University of Cambridge with strong interests in applied mathematics and theoretical physics, particularly in quantum field theory, general relativity, fluid dynamics, and various other areas of mathematical/theoretical physics. Actively engaged in mathematics outreach and education, with experience mentoring university applicants and communicating complex concepts to diverse audiences (ages 8–adult). Accomplished musician with teaching and performance experience. Seeking PhD opportunities or careers integrating mathematical problem-solving with research or education.
 
 ---
 
-## Education
+<h2><div align="center">
+Education
+</div></h2>
 
 ### University of Cambridge
 **Mathematics, BA (Hons) and MMath** | *Sept 2023 – Aug 2027*
 * **Grade:** 1st Class Honours (BA), TBC (MMath)
-* **Honours:** Scholar of King's College, Cambridge;
-* **Part II Courses:** Principles and Applications of Quantum Mechanics, General Relativity, Electrodynamics, Dynamical Systems, Fluid Dynamics, Waves, Numerical Analysis, Classical Dynamics, Statistical Physics, Mathematical Biology
+* Courses include Quantum Field Theory; General Relativity; Astrophysical Fluid Dynamics, and in various other areas of theoretical physics/applied mathematics
 * **Societies:** Cambridge University Scientific Society, Cambridge University Jazz Society, King's College Music Society (Tenor in King's Voices; Keyboardist for band Silver Street)
 
 ### Chiswick School
@@ -33,7 +34,35 @@ Mathematician at the University of Cambridge with strong interests in applied ma
 
 ---
 
-## Experience
+<h2><div align="center">
+Research Experience
+</div></h2>
+
+**Oceanic Mixed Bottom Layers** | *Jul 2026 – Oct 2026*
+* Supervised by Prof. John Taylor, Dr Bethan Wynne-Cattanach, Dr Yuchen Ma
+* Partnered with Tian Lang Liu
+* Investigated evolution and growth of oceanic bottom mixed layers (in the regime of the abyssal ocean), simulating the effects of tides and benthic storms
+* Developed numerical solutions using Oceananigans CFD solver to analyse long-term growth
+* Operated on the Faculty of Mathematics HPC (Swirles)
+* Summer group project as part of the Cambridge Faculty of Mathematics' SRIM programme
+
+**Noether's Theorem: Conservation Laws and Symmetries** | *Jul 2025 – Oct 2025*
+* Supervised by Prof. Martin Hyland
+* Investigated Noether's theorem via an algebraic perspective, heavily inspired by John Baez's paper "Getting to the Bottom of Noether's Theorem"
+* Reviewed ideas from pure mathematics and mathematical physics, using classical literature (such as Arnold, Landau & Lifschitz)
+* Summer research project as part of the King's Summer Research Programme
+
+**CATAM Projects** | *Sep 2024 – Jun 2026*
+* Parts IB & II (2nd, 3rd years) of the Cambridge Mathematical Tripos
+* Projects have included: Cosmological Distances, Bound State Energies for 1D Potentials, Minimsation Methods, Ordinary Differential Equation
+
+More details about my projects are [here](/pages/projects.md).
+
+---
+
+<h2><div align="center">
+Experience
+</div></h2>
 
 ### University of Cambridge – Faculty of Mathematics
 **Student Helper** | *Feb 2024 – Present*
@@ -79,31 +108,39 @@ Mathematician at the University of Cambridge with strong interests in applied ma
 
 ---
 
-## Research Projects
-
-**Oceanic Mixed Bottom Layers** | *Jul 2026 – Present*
-* 8-week group project as part of the Cambridge Faculty of Mathematics' SRIM programme
-* Supervised by Prof. John Taylor, Dr Bethan Wynne-Cattanach, Dr Yuchen Ma
-* Partnered with Tian Lang Liu
-* Technical skills: Julia, GitHub, numerical modelling
-
-**Noether's Theorem: Conservation Laws and Symmetries** | *Jul 2025 – Aug 2025*
-* 8-week research project as part of the King's Summer Research Programme
-* Supervised by Prof. Martin Hyland
-* Focused on algebraic approaches to fundamental physics principles
+<h2><div align="center">
+Talks & Presentations
+</div></h2>
+* October 12th 2026: Faculty of Mathematics Summer Research Festival "*Predicting the Evolution and Growth of the Bottom Mixed Layer*", Cambridge (UK)
+* October 11th 2025: King's College Summer Research Showcase "*Noether's Theorem: Conservation Laws and Symmetries*", Cambridge (UK)
 
 ---
 
-## Honours & Awards
-* **Scholar of King's College, Cambridge**
-* **RSC 55th International Chemistry Olympiad** – Gold
-* **UKMT Senior Maths Challenge** – Gold
-* **The Duke of Edinburgh's Award** – Bronze
-* **Jack Petchey Achievement Award**
+<h2><div align="center">
+Honours & Awards
+</div></h2>
+* **Scholar of King's College, Cambridge** (2025,2026)
+* **RSC 55th International Chemistry Olympiad** – Gold (2023)
+* **International Gamma Mathematical Olympiad** – Honourable Mention (2022), ranked 60th out of 1000+ participants
+* **UKMT Senior Maths Challenge** – Gold (2022) with perfect score
+* **The Duke of Edinburgh's Award** – Bronze (2020)
+* **Jack Petchey Achievement Award** (2018)
 
 ---
 
-## Certifications & Skills
-* **Certifications:** TCL Level 4 Diploma in Music Performance (ATCL), ABRSM Grade 8 Practical Music, Work Smarter with Microsoft Excel (Issued Aug 2024)
-* **Technical Skills:** Julia, Python, GitHub, Visual Studio Code, Google Workspace, Microsoft Office (Excel, Word, Forms), LaTeX, WordPress
+<h2><div align="center">
+Certifications & Skills
+</div></h2>
+* **Programming languages:** MATLAB, LaTeX, Julia, Python
+* **Developer tools:** GitHub, Visual Studio Code
+* **Other tools:** Google Workspace, Microsoft Office, WordPress
 * **Languages:** English (Native/Bilingual), Mandarin Chinese (Native/Bilingual), German (Elementary)
+
+---
+
+<h2><div align="center">
+Extracurricular
+</div></h2>
+* King's Voices: Tenor (2023-)
+* King's College Music Society: Treasurer (2024-26)
+* Piano Performance, with certifications in TCL Level 4 Diploma in Music Performance (ATCL), ABRSM Grade 8 Practical Music

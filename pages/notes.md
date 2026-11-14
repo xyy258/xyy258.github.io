@@ -29,14 +29,18 @@ Any comments/corrections are welcome (since I'm very human)!
 # Courses
 
 Below are a list of courses that I have properly taken.
-For courses in *italics*, I attended mostly for my own enjoyment and/or curiosity, so I may not have the most in-depth knowledge on those courses, but this is just a checklist for what I might upload in the future...
-feel free to enquire about notes for courses I haven't uploaded yet!
+For courses in *italics*, I attended for my own enjoyment and/or curiosity, so there many not be very detailed resources for them, but this is just a checklist for what I might upload in the future...
+
+Feel free to enquire about notes for courses I haven't uploaded yet!
+
+**Part III:** Quantum Field Theory; General Relativity; Symmetries, Particles and Fields; Astrophysical Fluid Dynamics; *Cosmology; Statistical Field Theory; Perturbation Methods*
+[TBC: Advanced Quantum Field Theory; String Theory; The Standard Model; Black Holes]
 
 **Part II:** Principles of Quantum Mechanics; Applications of Quantum Mechanics; General Relativity; Electrodynamics; Dynamical Systems; Fluid Dynamics; Waves; Numerical Analysis; Classical Dynamics; Statistical Physics; Mathematical Biology; *Cosmology; Asymptotic Methods; Integrable Systems*
 
 **Part IB:** Quantum Mechanics; Fluid Dynamics; Electromagnetism; Numerical Analysis; Complex Methods; Variational Principles; Markov Chains; Optimisation; Methods; Groups, Rings & Modules; Analysis & Topology; Linear Algebra; *Complex Analysis; Statistics*
 
-**Part IA**: Analysis I; Vector Calculus; Differential Equations; Dynamics & Relativity; Numbers & Sets; Vectors & Matrices; Groups; Probability; *Mechanics*
+**Part IA**: Analysis I; Vector Calculus; Differential Equations; Dynamics & Relativity; Numbers & Sets; Vectors & Matrices; Groups; Probability; Mechanics
 
 <img style="display:block; margin:auto;"
   alt="Rooftop of Centre for Mathematical Sciences"
