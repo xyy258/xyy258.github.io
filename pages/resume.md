@@ -6,7 +6,7 @@ title: Résumé
 # Xing Yu Yi
 **Maths BA (Hons), MMath Student | University of Cambridge**
 
-[LinkedIn](https://www.linkedin.com/in/xing-yu-yi) | United Kingdom
+[LinkedIn](https://www.linkedin.com/in/xing-yu-yi) | [PDF version](/assets/pdf/Xing_Yu_Yi_CV.pdf) | United Kingdom
 
 ---
 
