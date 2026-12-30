@@ -70,29 +70,29 @@ Experience
 * Explain mathematical concepts to diverse audiences (ages 8–16 and adults) at the Cambridge Festival, using effective questioning and accessible explanations
 * Support prospective students during Faculty Open Days
 
-### University of Cambridge
-**CAMbassador** | *Mar 2025 – Present*
-* Mentor for the Cambridge Shadowing Scheme and STEM SMART, providing support to prospective students
-* Prepare and lead online mock seminars (Target Oxbridge and HE+) for cohorts of 3–10 students
-* Participate in 20+ annual outreach events promoting study at the University
-
 ### King's College, Cambridge
 **Student Helper** | *Dec 2023 – Present*
 * Lead teams of 8–10 student tour guides during Open Days, managing large visitor groups (1,000+ per day)
 * Lead campus tours for school groups of 30+ students
 * Support key outreach events: STEP workshops, residentials, Women in Mathematics Residential, Maths from the Underground
 
-### Project Access
-**Mentor** | *Jan 2024 – Present*
-* Provide online support for university applicants from disadvantaged backgrounds through the university application process
+### University of Cambridge
+**CAMbassador** | *Mar 2025 – Present*
+* Mentor for the Cambridge Shadowing Scheme and STEM SMART, providing support to prospective students
+* Prepare and lead online mock seminars (Target Oxbridge and HE+) for cohorts of 3–10 students
+* Participate in 20+ annual outreach events promoting study at the University
 
 ### King's College Music Society
-**Treasurer** | *Oct 2024 – Present*
+**Treasurer** | *Oct 2024 – Oct 2026*
 * Manage finances, budgets, and expenditures; document annual income/expenditure using Google Sheets and Microsoft Excel
 * Organise sales and ticketing via Eventbrite and SumUp for 1,000+ members
 * Coordinate social media strategy: increased Instagram activity by 20% and link clicks by 275%
 * Maintain WordPress website and Linktree
 * Hire orchestral music via Zinfonia
+
+### Project Access
+**Mentor** | *Jan 2024 – Sep 2026*
+* Provide online support for university applicants from disadvantaged backgrounds through the university application process
 
 ### Freelance
 **Piano Teacher** | *Aug 2021 – Aug 2023*
@@ -134,7 +134,7 @@ Certifications & Skills
 * **Programming languages:** MATLAB, LaTeX, Julia, Python
 * **Developer tools:** GitHub, Visual Studio Code
 * **Other tools:** Google Workspace, Microsoft Office, WordPress
-* **Languages:** English (Native/Bilingual), Mandarin Chinese (Native/Bilingual), German (Elementary)
+* **Languages:** English (Native/Bilingual), Mandarin Chinese (Native/Bilingual), German (Limited working proficiency)
 
 ---
 

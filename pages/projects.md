@@ -83,7 +83,7 @@ The list of projects that I have completed are below:
   </table>
 </div>
 
-| <img src="/assets/img/gallery/catam.jpeg" alt="CATAM, the cat" width="75%"> | <img src="/assets/img/gallery/cmscat.jpeg" alt="Another cat at CMS" width="75%"> |
+| <img src="/assets/img/gallery/catam.jpg" alt="CATAM, the cat" width="75%"> | <img src="/assets/img/gallery/cmscat.jpg" alt="Another cat at CMS" width="75%"> |
 |:---:|:---:|
 | CATAM, the cat! | Another cat who also loves hanging out at CMS! |
 
@@ -98,6 +98,6 @@ Any comments/corrections are very welcome!
 
 <img style="display:block; margin:auto;"
   alt="Rooftop of Centre for Mathematical Sciences"
-  src="/assets/img/gallery/cmsrooftop.jpeg"
+  src="/assets/img/gallery/cmsrooftop.jpg"
   width="80%"
 />

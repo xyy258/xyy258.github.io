@@ -26,6 +26,12 @@ Any comments/corrections are welcome (since I'm very human)!
 
 ---
 
+# Example Sheets
+
+*More to come in due course...*
+
+---
+
 # Courses
 
 Below are a list of courses that I have properly taken.
@@ -44,6 +50,6 @@ Feel free to enquire about notes for courses I haven't uploaded yet!
 
 <img style="display:block; margin:auto;"
   alt="Rooftop of Centre for Mathematical Sciences"
-  src="/assets/img/gallery/cmsrooftop.jpeg"
+  src="/assets/img/gallery/cmsrooftop.jpg"
   width="75%"
 />
