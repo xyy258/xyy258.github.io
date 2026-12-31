@@ -24,7 +24,7 @@ A research presentation was also made and presented at the Faculty of Mathematic
 <img style="display:block; margin:auto;"
   alt="Ekman mixed layer"
   src="/assets/img/projects/ekman.png"
-  width="85%"
+  width="80%"
   height="auto"
 />
 
@@ -83,7 +83,7 @@ The list of projects that I have completed are below:
   </table>
 </div>
 
-| <img src="/assets/img/gallery/catam.jpg" alt="CATAM, the cat" width="75%"> | <img src="/assets/img/gallery/cmscat.jpg" alt="Another cat at CMS" width="75%"> |
+| <img src="/assets/img/gallery/catam.jpg" alt="CATAM, the cat" width="70%"> | <img src="/assets/img/gallery/cmscat.jpg" alt="Another cat at CMS" width="70%"> |
 |:---:|:---:|
 | CATAM, the cat! | Another cat who also loves hanging out at CMS! |
 
@@ -99,5 +99,5 @@ Any comments/corrections are very welcome!
 <img style="display:block; margin:auto;"
   alt="Rooftop of Centre for Mathematical Sciences"
   src="/assets/img/gallery/cmsrooftop.jpg"
-  width="80%"
+  width="65%"
 />

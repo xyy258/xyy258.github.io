@@ -51,5 +51,5 @@ Feel free to enquire about notes for courses I haven't uploaded yet!
 <img style="display:block; margin:auto;"
   alt="Rooftop of Centre for Mathematical Sciences"
   src="/assets/img/gallery/cmsrooftop.jpg"
-  width="75%"
+  width="65%"
 />
