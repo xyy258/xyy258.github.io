@@ -2,7 +2,7 @@
   // ---- SETTINGS: adjust these ----
   const SIDEBAR_VW = 23; // sidebar width as a % of the window (ignored on phones)
   const DRIFT = 30;      // px per second while idle; 0 turns drifting off, negative drifts right
-  const IDLE = 2000;     // ms without interaction before drifting resumes
+  const IDLE = 500;     // ms without interaction before drifting resumes
   const SNAP = 500;      // ms for each move to a photo; higher is a softer glide
   // --------------------------------
 
